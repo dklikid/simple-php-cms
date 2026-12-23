@@ -1,9 +1,24 @@
-PEMASANGAN
-1. Butuh hosting PHP 7.4+ dengan SQLite (cPanel / Apache / LiteSpeed).
-2. Upload zip ke folder website lalu ekstrak. Pastikan .htaccess di folder data dan uploads ikut.
-3. Folder data dan uploads harus bisa ditulis (755 atau 775).
-4. Ubah nama website di site.php.
-5. SEGERA buka /login.php dan buat akun admin (orang pertama yang membukanya bisa membuat akun).
-6. Aktifkan HTTPS. Pastikan /data/site.sqlite TIDAK bisa diunduh (Nginx: blokir folder data di konfigurasi).
-7. Backup rutin folder data dan uploads.
-Pasang di folder kosong, jangan menimpa website lain.
+![simple-php-cms](banner-github-dklik.png)
+
+![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4)
+![SQLite](https://img.shields.io/badge/database-SQLite-003B57)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+# simple-php-cms
+Simple PHP + SQLite website with an admin dashboard.
+
+## Features
+- Posts with cover images, pages, categories and members
+- Custom menu, home page settings, About section and footer styles
+- Social links and copyable code blocks
+
+## Install
+1. Use PHP hosting (7.4+) with SQLite. GitHub Pages will not work.
+2. Click **Code > Download ZIP**, then upload the files to your hosting.
+3. Make sure the `data` and `uploads` folders are writable.
+4. Change the website name in `site.php`.
+5. Open `/login.php` right away to create the admin account.
+6. Check that `/data/site.sqlite` cannot be downloaded. On Nginx, block the `data` folder.
+
+## Notes
+The code has not been security audited. Social icons are from Simple Icons.
